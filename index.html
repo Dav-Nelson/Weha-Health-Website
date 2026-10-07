@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Weha Health — your AI companion for a healthier motherhood journey. Voice-first, multilingual health support for pregnancy and early motherhood. A PIIN Labs venture.">
+    <meta name="theme-color" content="#1E4436">
+    <meta name="keywords" content="Weha Health, maternal health AI, pregnancy companion, breastfeeding support, voice-first health app, multilingual health support, PIIN Labs">
+    <meta name="author" content="PIIN Labs">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://wehahealth.com/">
+    <meta property="og:title" content="Weha Health">
+    <meta property="og:description" content="Your AI companion for a healthier motherhood journey.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Weha Health">
+    <meta property="og:url" content="https://wehahealth.com/">
+    <meta property="og:image" content="https://wehahealth.com/images/weha-logo.png">
+    <meta property="og:image:alt" content="Weha Health — your AI companion for a healthier motherhood journey">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Weha Health">
+    <meta name="twitter:description" content="Your AI companion for a healthier motherhood journey.">
+    <meta name="twitter:image" content="https://wehahealth.com/images/weha-logo.png">
+    <title>Weha Health</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons: self-hosted Lucide v1.8.0 subset (icons.js). No CDN at runtime,
+         so the icon set can never be broken by an upstream release. -->
+    <script src="icons.js" defer></script>
+    <script src="script.js" defer></script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://wehahealth.com/#organization",
+                "name": "Weha Health",
+                "url": "https://wehahealth.com/",
+                "logo": "https://wehahealth.com/images/weha-logo.png",
+                "email": "wehahealth@gmail.com",
+                "sameAs": [
+                    "https://vm.tiktok.com/ZS9DByFHvfHrM-jW5Sf/",
+                    "https://www.facebook.com/profile.php?id=61593722441648",
+                    "https://x.com/WehaHealth",
+                    "https://www.linkedin.com/company/wehahealth/"
+                ],
+                "description": "Weha Health builds voice-first, multilingual AI health support for pregnancy and early motherhood. A PIIN Labs venture.",
+                "parentOrganization": { "@type": "Organization", "name": "PIIN Labs" }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://wehahealth.com/#website",
+                "url": "https://wehahealth.com/",
+                "name": "Weha Health",
+                "inLanguage": "en",
+                "publisher": { "@id": "https://wehahealth.com/#organization" }
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#hero">Skip to content</a>
+
+    <!-- ============ NAVIGATION ============ -->
+    <header class="nav-bar" id="nav-bar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo" aria-label="Weha Health — home">
+                <span class="logo-mark" aria-hidden="true"><img src="images/weha-logo.png" alt="" width="241" height="167" decoding="async"></span>
+                <span class="logo-text">Weha <em>Health</em></span>
+            </a>
+
+            <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+                <a href="#hero" class="nav-item is-active" aria-current="true">Home</a>
+                <a href="#how-it-works" class="nav-item">How it works</a>
+                <a href="#features" class="nav-item">Features</a>
+                <a href="#about" class="nav-item">About</a>
+            </nav>
+
+            <div class="nav-actions">
+                <span class="btn btn-primary nav-cta coming-soon" aria-disabled="true">coming soon..</span>
+                <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+                    <i data-lucide="menu" class="ic-menu"></i><i data-lucide="x" class="ic-x"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+
+    <main id="main">
+        <!-- ============ HERO ============ -->
+        <section class="hero" id="hero">
+            <div class="hero-bg" aria-hidden="true">
+                <img class="hero-photo" src="images/hero_new.png" alt="" width="3060" height="1855" decoding="async" fetchpriority="high">
+                <div class="blob blob-a"></div>
+                <div class="blob blob-b"></div>
+                <div class="blob blob-c"></div>
+                <div class="ring ring-a"></div>
+                <div class="ring ring-b"></div>
+                <div class="dot-grid"></div>
+                <div class="shape-pill pill-a"></div>
+                <div class="shape-pill pill-b"></div>
+                <svg class="heartbeat-line" viewBox="0 0 220 60" fill="none" aria-hidden="true">
+                    <polyline points="0,30 40,30 52,18 64,46 76,26 88,30 220,30" class="hb-path"/>
+                </svg>
+            </div>
+
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <p class="hero-eyebrow"><span class="eyebrow-icon" aria-hidden="true"><i data-lucide="sparkles"></i></span> AI-powered maternal &amp; child care</p>
+                    <h1 class="reveal d-1">Your AI companion for a <span class="accent">healthier</span> motherhood journey.</h1>
+                    <p class="hero-sub reveal d-2">Daily health questions, symptom worries, feeding and recovery guidance answered by an AI companion and assistant that speaks your language, whenever you need it.</p>
+                    <div class="hero-actions reveal d-3">
+                        <a href="#how-it-works" class="btn btn-primary btn-lg">Explore Weha <i data-lucide="arrow-right"></i></a>
+                        <span class="btn btn-ghost btn-lg coming-soon" aria-disabled="true">coming soon..</span>
+                    </div>
+                    <ul class="hero-stats reveal d-4">
+                        <li><strong>24/7</strong><span>Always available</span></li>
+                        <li><strong>5+</strong><span>Languages supported</span></li>
+                        <li><strong>3 min</strong><span>To first answer</span></li>
+                    </ul>
+                </div>
+                <div class="hero-stage reveal d-2">
+                    <div class="ai-card" id="ai-card">
+                        <div class="ai-card-top">
+                            <span class="ai-avatar" aria-hidden="true"><i data-lucide="sparkles"></i></span>
+                            <div class="ai-identity">
+                                <span class="ai-name">Weha AI</span>
+                                <span class="ai-status"><i class="status-dot" aria-hidden="true"></i> Online</span>
+                            </div>
+                            <span class="ai-badge">Beta</span>
+                        </div>
+
+                        <div class="ai-chat" id="ai-chat" aria-live="polite">
+                            <div class="msg msg-ai">
+                                <p>Hi mama &#128075; How can I help you today?</p>
+                            </div>
+                        </div>
+
+                        <div class="ai-suggestions">
+                            <button type="button" class="chip">I've been feeling dizzy</button>
+                            <button type="button" class="chip">Breastfeeding tips</button>
+                            <button type="button" class="chip">Is this normal?</button>
+                        </div>
+
+                        <button class="ask-button" id="ask-button" type="button">
+                            <span class="ask-icon"><i data-lucide="mic"></i></span>
+                            <span class="ask-label">Ask Weha</span>
+                            <span class="ask-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+                        </button>
+                        <p class="ai-hint" id="ai-hint">Tap to speak &middot; Demo only, nothing is recorded</p>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#how-it-works" class="scroll-cue" aria-label="Scroll to how it works section">
+                <i data-lucide="chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- ============ HOW IT WORKS ============ -->
+        <section class="section how-it-works" id="how-it-works">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">How it works</p>
+                    <h2 class="section-title">From a worried question to a calm answer in three steps.</h2>
+                    <p class="section-sub">No complex articles, no jargon to decode. Weha meets you where you are on any phone, in your own voice.</p>
+                </div>
+                <div class="steps-grid">
+                    <article class="step-card reveal">
+                        <span class="step-num">01</span>
+                        <span class="step-icon" aria-hidden="true"><i data-lucide="mic"></i></span>
+                        <h3>Ask in your own words</h3>
+                        <p>Tap the mic and speak naturally in English, Yor&#249;b&#225;, Akan, Pidgin or Amharic. Typing works too, if you prefer.</p>
+                        <button type="button" class="step-toggle" aria-expanded="false">More about this step <i data-lucide="chevron-down"></i></button>
+                        <p class="step-more">Weha is voice-first because speech feels more natural than forms, every mother deserves to explain her worries without a keyboard.</p>
+                    </article>
+
+                    <article class="step-card reveal d-1">
+                        <span class="step-num">02</span>
+                        <span class="step-icon" aria-hidden="true"><i data-lucide="activity"></i></span>
+                        <h3>Weha listens &amp; triages</h3>
+                        <p>Tell Weha how you feel. It asks gentle follow-up questions, picks up on warning signs, and sorts everyday worries from emergencies.</p>
+                        <button type="button" class="step-toggle" aria-expanded="false">More about this step <i data-lucide="chevron-down"></i></button>
+                        <p class="step-more">Triage guidance follows internationally recognised maternal-care checklists, so serious symptoms are always flagged with clear next steps.</p>
+                    </article>
+
+                    <article class="step-card reveal d-2">
+                        <span class="step-num">03</span>
+                        <span class="step-icon" aria-hidden="true"><i data-lucide="compass"></i></span>
+                        <h3>Get calm, clear guidance</h3>
+                        <p>Receive practical, evidence-informed steps and know exactly when to call a midwife, a clinic or emergency services.</p>
+                        <button type="button" class="step-toggle" aria-expanded="false">More about this step <i data-lucide="chevron-down"></i></button>
+                        <p class="step-more">Every answer is grounded in WHO and national maternal-health guidance, with sources you can check any time.</p>
+                    </article>
+                </div>
+
+                <div class="steps-cta reveal">
+                    <p>Curious what a conversation feels like?</p>
+                    <span class="btn btn-primary coming-soon" aria-disabled="true">coming soon..</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ FEATURES ============ -->
+        <section class="section features" id="features">
+            <div class="container">
+                <div class="section-head center reveal">
+                    <p class="eyebrow">Features</p>
+                    <h2 class="section-title">Everything a mother needs, in her pocket.</h2>
+                    <p class="section-sub">Thoughtfully built for the realities of pregnancy and early motherhood, from 2am feeding worries to clinic-day questions.</p>
+                </div>
+                <div class="features-grid">
+                <article class="feature-card reveal" data-accent="gold">
+                        <span class="feature-icon" aria-hidden="true"><i data-lucide="languages"></i></span>
+                        <span class="feature-tag">Voice-first</span>
+                        <h3>Multilingual voice support</h3>
+                        <p>Ask in English, Yor&#249;b&#225;, Akan, Pidgin or Amharic, Weha understands you and answers back in the same language you're most comfortable with.</p>
+                        <span class="feature-link coming-soon" aria-disabled="true">coming soon..</span>
+                    </article>
+
+                <article class="feature-card reveal d-1" data-accent="clay">
+                        <span class="feature-icon" aria-hidden="true"><i data-lucide="stethoscope"></i></span>
+                        <span class="feature-tag">Clinical-grade</span>
+                        <h3>Symptom triage</h3>
+                        <p>Describe what you're feeling. Weha asks gentle questions, flags warning signs and calmly guides you to the right level of care.</p>
+                        <span class="feature-link coming-soon" aria-disabled="true">coming soon..</span>
+                    </article>
+
+                <article class="feature-card reveal d-2" data-accent="plum">
+                        <span class="feature-icon" aria-hidden="true"><i data-lucide="baby"></i></span>
+                        <span class="feature-tag">Daily companion</span>
+                        <h3>Maternal tracking</h3>
+                        <p>Pregnancy week-by-week, baby movements, feeding and recovery milestones tracked gently in one calm place, without the overwhelm.</p>
+                        <span class="feature-link coming-soon" aria-disabled="true">coming soon..</span>
+                    </article>
+
+                <article class="feature-card reveal" data-accent="plum">
+                        <span class="feature-icon" aria-hidden="true"><i data-lucide="shield-check"></i></span>
+                        <h3>Private &amp; secure</h3>
+                        <p>Your conversations stay between you and Weha. No ads, no data-selling, no judgement, ever.</p>
+                    </article>
+
+                <article class="feature-card reveal d-1" data-accent="gold">
+                        <span class="feature-icon" aria-hidden="true"><i data-lucide="clock"></i></span>
+                        <h3>Always on, 24/7</h3>
+                        <p>Night-time feeds, early-morning aches, and travel worries, Weha is awake whenever you are, in seconds.</p>
+                    </article>
+
+                <article class="feature-card reveal d-2" data-accent="clay">
+                        <span class="feature-icon" aria-hidden="true"><i data-lucide="book-open"></i></span>
+                        <h3>Evidence-informed</h3>
+                        <p>Every answer is grounded in WHO and national maternal-health guidance, with sources you can check yourself.</p>
+                    </article>
+                </div>
+
+                <div class="features-cta reveal">
+                    <span class="btn btn-primary btn-lg coming-soon" aria-disabled="true">coming soon..</span>
+                </div>
+            </div>
+        </section>
+        <!-- ============ ABOUT / MISSION ============ -->
+        <section class="section about" id="about">
+            <div class="about-ring" aria-hidden="true"></div>
+            <div class="container about-grid">
+                <div class="about-content">
+                    <p class="eyebrow eyebrow-light reveal">Our mission</p>
+                    <h2 class="about-title reveal d-1">Care that speaks your language and takes you seriously.</h2>
+                    <p class="about-sub reveal d-2">Weha Health exists because every mother deserves trusted answers the moment she has a question not only when a clinic is open. By pairing voice-first access with clinical guidance, we bring calm, confident care closer to home.</p>
+
+                    <ul class="mission-list reveal d-2">
+                        <li><i data-lucide="check"></i><span>Voice-first access for every mother even with low literacy or a long to-do list.</span></li>
+                        <li><i data-lucide="check"></i><span>Answers grounded in trusted, local, WHO-aligned clinical guidance.</span></li>
+                        <li><i data-lucide="check"></i><span>A caring companion that escalates to human care the moment it matters.</span></li>
+                    </ul>
+
+                    <div class="about-company reveal d-3">
+                        <h3>About Weha Health</h3>
+                        <p>Weha Health is a maternal &amp; child health company built by PIIN Labs. We design voice-first AI that understands mothers in their own languages, shaped together with midwives, clinicians and the families who rely on it every day.</p>
+                    </div>
+
+                    <div class="piin-block reveal d-3">
+                        <span class="piin-icon" aria-hidden="true"><i data-lucide="building-2"></i></span>
+                        <div>
+                            <strong>A PIIN Labs venture</strong>
+                            <p>PIIN Labs is a venture studio that builds grounded AI products for real-world care. Weha is its flagship companion and assistant for maternal and child health.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-visual reveal d-2">
+                    <div class="about-card">
+                        <span class="about-quote" aria-hidden="true"><i data-lucide="quote"></i></span>
+                        <blockquote>&ldquo;I asked Weha a question at 2am while my baby slept. It felt like a friend who actually knows what she's talking about.&rdquo;</blockquote>
+                        <div class="about-chips">
+                            <span class="chip-static"><i data-lucide="heart-pulse"></i> Zero judgement</span>
+                            <span class="chip-static"><i data-lucide="zap"></i> Replies in seconds</span>
+                            <span class="chip-static"><i data-lucide="shield-check"></i> Private by design</span>
+                        </div>
+                        <div class="about-stats">
+                            <div><strong>24/7</strong><span>Support</span></div>
+                            <div><strong>5+</strong><span>Languages</span></div>
+                            <div><strong>100%</strong><span>Private</span></div>
+                        </div>
+                    </div>
+                    <span class="btn btn-ghost btn-lg coming-soon" aria-disabled="true">coming soon..</span>
+                </div>
+            </div>
+        </section>
+        <!-- ============ GET STARTED / CTA ============ -->
+        <section class="section cta" id="get-started">
+            <div class="container">
+                <div class="cta-card reveal">
+                    <div class="cta-glow" aria-hidden="true"></div>
+                    <h2>Ready to meet your AI companion?</h2>
+                    <p>Join mothers who ask Weha anything feeding, healing, sleeping, coping. A caring companion that goes wherever you go.</p>
+                    <div class="cta-actions">
+                        <span class="btn btn-primary btn-lg coming-soon" aria-disabled="true">coming soon..</span>
+                        <a href="#how-it-works" class="btn btn-ghost btn-lg">See how it works</a>
+                    </div>
+                    <p class="cta-hint"><i data-lucide="shield-check"></i> Free to try &middot; No download &middot; Works on any phone</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="logo" aria-label="Weha Health — back to top">
+                        <span class="logo-mark" aria-hidden="true"><img src="images/weha-logo.png" alt="" width="241" height="167" decoding="async"></span>
+                        <span class="logo-text">Weha <em>Health</em></span>
+                    </a>
+                    <p>Your AI companion for a healthier motherhood journey built with care by PIIN Labs.</p>
+                    <form class="newsletter" id="newsletter-form" novalidate>
+                        <label for="newsletter-email">Get product updates</label>
+                        <div class="newsletter-row">
+                            <input type="email" id="newsletter-email" name="email" placeholder="mum@example.com" autocomplete="email" required>
+                            <button type="submit" aria-label="Subscribe to product updates"><i data-lucide="send"></i></button>
+                        </div>
+                    </form>
+                </div>
+                <nav class="footer-col" aria-label="Product links">
+                    <h4>Product</h4>
+                    <a href="#how-it-works">How it works</a>
+                    <a href="#features">Features</a>
+                    <span class="footer-soon">coming soon..</span>
+                    <a href="#get-started">Get started</a>
+                </nav>
+                <nav class="footer-col" aria-label="Company links">
+                    <h4>Company</h4>
+                    <a href="#about">About Weha</a>
+                    <a href="#about">Our mission</a>
+                    <a href="#get-started">PIIN Labs</a>
+                    <a href="mailto:wehahealth@gmail.com">Contact</a>
+                </nav>
+                <nav class="footer-col" aria-label="Care resources links">
+                    <h4>Care</h4>
+                    <a href="#features">Maternal health</a>
+                    <a href="#how-it-works">Safety first</a>
+                    <span class="footer-soon">coming soon..</span>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> Weha Health &middot; <span class="footer-piin">A PIIN Labs venture</span> &middot; Made with &#128154; for mothers everywhere.</p>
+                <nav class="footer-legal" aria-label="Legal links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Use</a>
+                </nav>
+                <div class="footer-social">
+                    <!-- Brand logos are inline SVG (Lucide does not ship social/brand icons);
+                         the email icon uses Lucide's core "mail" icon. -->
+                    <a href="https://vm.tiktok.com/ZS9DByFHvfHrM-jW5Sf/" target="_blank" rel="noopener noreferrer" aria-label="Weha Health on TikTok">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61593722441648" target="_blank" rel="noopener noreferrer" aria-label="Weha Health on Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M24 12.073C24 5.404 18.627 0 12 0S0 5.404 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+                    </a>
+                    <a href="https://x.com/WehaHealth" target="_blank" rel="noopener noreferrer" aria-label="Weha Health on X (Twitter)">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/company/wehahealth/" target="_blank" rel="noopener noreferrer" aria-label="Weha Health on LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="mailto:wehahealth@gmail.com" aria-label="Email Weha Health"><i data-lucide="mail"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- ============ VOICE MODAL (mock voice session) ============ -->
+    <div class="modal" id="voice-modal" role="dialog" aria-modal="true" aria-labelledby="voice-modal-title" aria-hidden="true">
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-card">
+            <div class="modal-head">
+                <span class="ai-avatar" aria-hidden="true"><i data-lucide="sparkles"></i></span>
+                <div class="modal-titles">
+                    <p class="modal-title" id="voice-modal-title">Weha AI</p>
+                    <p class="modal-status"><i class="status-dot is-live" aria-hidden="true"></i><span id="modal-status-text">Listening…</span></p>
+                </div>
+                <button class="modal-close" type="button" data-close-modal aria-label="Close voice assistant"><i data-lucide="x"></i></button>
+            </div>
+
+            <div class="modal-body">
+                <button class="mic-orb" id="mic-orb" type="button" aria-label="Pause or resume the voice demo">
+                    <span class="orb-ripple" aria-hidden="true"></span>
+                    <span class="orb-core" aria-hidden="true"><i data-lucide="mic"></i></span>
+                    <span class="orb-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+                </button>
+                <p class="mic-hint" id="mic-hint">Tap the mic to pause or resume…</p>
+                <div class="transcript" id="transcript" aria-live="polite"></div>
+            </div>
+
+            <div class="modal-foot">
+                <button type="button" class="btn btn-ghost-light" data-close-modal><i data-lucide="mic-off"></i> End session</button>
+                <span class="modal-note"><i data-lucide="shield-check"></i> Demo only, no audio leaves your device</span>
+            </div>
+        </div>
+    </div>
+
+    <noscript>
+        <style>
+            .reveal { opacity: 1; transform: none; }
+        </style>
+        <div style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 999; background: #1F1B14; color: #F9F4EA; text-align: center; padding: 10px; font: 14px 'DM Sans', sans-serif;">Please enable JavaScript to explore Weha's interactive voice demo.</div>
+    </noscript>
+</body>
+</html>

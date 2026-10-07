@@ -1,0 +1,5 @@
+# robots.txt — Weha Health
+User-agent: *
+Allow: /
+
+Sitemap: https://wehahealth.com/sitemap.xml
