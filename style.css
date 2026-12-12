@@ -420,6 +420,45 @@ body.no-scroll { overflow: hidden; }
 .ask-button.is-listening .ask-label { color: var(--gold); }
 
 .ai-hint { margin-top: .8rem; text-align: center; font-size: .76rem; color: rgba(255, 255, 255, .55); }
+/* ============ THE PROBLEM ============ */
+.problem { background: var(--ivory); }
+.problem .section-head { max-width: 720px; }
+.problem-grid {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.2rem;
+}
+.problem-card {
+    --accent: var(--gold);
+    position: relative; display: flex; flex-direction: column;
+    padding: 1.6rem 1.45rem 1.75rem;
+    background: var(--white); border: 1px solid var(--line);
+    border-radius: 20px; box-shadow: var(--shadow-sm);
+}
+.problem-card::after {
+    content: ''; position: absolute; left: 1.45rem; bottom: -1px; width: 44px; height: 3px;
+    background: var(--accent); border-radius: 3px 3px 0 0;
+}
+.problem-card[data-accent="clay"] { --accent: var(--clay); }
+.problem-card[data-accent="plum"] { --accent: var(--plum-700); }
+.problem-card[data-accent="forest"] { --accent: var(--forest); }
+.problem .problem-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.problem-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: 1.15rem; }
+.problem-icon {
+    width: 48px; height: 48px; display: grid; place-items: center;
+    border-radius: 14px; transition: transform .35s var(--ease);
+}
+.problem-icon svg { width: 23px; height: 23px; }
+.problem-card[data-accent="gold"] .problem-icon { background: var(--gold-100); color: var(--gold-700); }
+.problem-card[data-accent="clay"] .problem-icon { background: var(--clay-100); color: var(--clay-700); }
+.problem-card[data-accent="plum"] .problem-icon { background: var(--plum-100); color: var(--plum-700); }
+.problem-card[data-accent="forest"] .problem-icon { background: rgba(var(--forest-rgb), .1); color: var(--forest); }
+.problem-card:hover .problem-icon { transform: scale(1.06); }
+.problem-index {
+    font-family: var(--font-head); font-size: .82rem; font-weight: 800;
+    letter-spacing: .08em; color: rgba(var(--ink-rgb), .22);
+}
+.problem-card h3 { font-size: 1.05rem; font-weight: 800; letter-spacing: -0.015em; margin-bottom: .5rem; }
+.problem-card p { font-size: .9rem; color: var(--muted); line-height: 1.65; }
 /* ============ HOW IT WORKS ============ */
 .how-it-works {
     background:
@@ -866,6 +905,7 @@ body.no-scroll { overflow: hidden; }
     .hero-stage { order: 2; }
     .steps-grid { grid-template-columns: 1fr; max-width: 560px; margin-inline: auto; }
     .steps-grid::before { display: none; }
+    .problem-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 
@@ -889,6 +929,7 @@ body.no-scroll { overflow: hidden; }
 
 @media (max-width: 560px) {
     .features-grid { grid-template-columns: 1fr; }
+    .problem-grid { grid-template-columns: 1fr; }
     .hero h1 { font-size: clamp(2.2rem, 9.5vw, 3rem); }
     .hero-actions .btn { width: 100%; }
     .steps-cta { flex-direction: column; text-align: center; border-radius: 24px; }
