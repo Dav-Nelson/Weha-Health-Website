@@ -338,7 +338,56 @@
     if (yearEl) yearEl.textContent = new Date().getFullYear();
 
     /* ------------------------------------------------------------
-       10. INIT
+       10. ACHIEVEMENT CARDS — pointer-tracked tilt and spotlight
+    ------------------------------------------------------------ */
+    const achievementCards = $$('.achievement-card');
+    const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    achievementCards.forEach((card) => {
+        let frame = 0;
+        let lastPointer = null;
+
+        const applyTilt = () => {
+            frame = 0;
+            if (!lastPointer) return;
+            const rect = card.getBoundingClientRect();
+            const x = Math.min(Math.max((lastPointer.clientX - rect.left) / rect.width, 0), 1);
+            const y = Math.min(Math.max((lastPointer.clientY - rect.top) / rect.height, 0), 1);
+            card.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
+            card.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+            card.style.setProperty('--rx', ((0.5 - y) * 5).toFixed(2) + 'deg');
+            card.style.setProperty('--ry', ((x - 0.5) * 5).toFixed(2) + 'deg');
+            card.style.setProperty('--glow', '1');
+        };
+
+        const resetTilt = () => {
+            if (frame) {
+                window.cancelAnimationFrame(frame);
+                frame = 0;
+            }
+            lastPointer = null;
+            card.classList.remove('is-hovering');
+            card.style.setProperty('--rx', '0deg');
+            card.style.setProperty('--ry', '0deg');
+            card.style.setProperty('--glow', '0');
+        };
+
+        card.addEventListener('pointerenter', () => {
+            if (reduceMotion.matches || !finePointer.matches) return;
+            card.classList.add('is-hovering');
+        });
+        card.addEventListener('pointermove', (event) => {
+            if (reduceMotion.matches || !finePointer.matches) return;
+            lastPointer = event;
+            if (!frame) frame = window.requestAnimationFrame(applyTilt);
+        }, { passive: true });
+        card.addEventListener('pointerleave', resetTilt);
+        card.addEventListener('pointercancel', resetTilt);
+    });
+
+    /* ------------------------------------------------------------
+       11. INIT
     ------------------------------------------------------------ */
     function init() {
         refreshIcons();
